@@ -43,13 +43,14 @@ export default function Home() {
       <Navbar />
 
       {/* Hero Section */}
-      <section className="relative h-[100dvh] flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-screen overflow-hidden">
+        {/* Background image */}
         <motion.div 
           className="absolute inset-0 z-0"
           style={{ y: heroY, opacity: heroOpacity }}
         >
-          <div className="absolute inset-0 bg-primary/40 z-10 mix-blend-multiply" />
-          <div className="absolute inset-0 bg-gradient-to-b from-primary/60 via-transparent to-primary/70 z-10" />
+          <div className="absolute inset-0 bg-primary/50 z-10" />
+          <div className="absolute inset-0 bg-gradient-to-b from-primary/40 via-primary/20 to-primary/60 z-10" />
           <img 
             src="/images/hero.png" 
             alt="Beautiful tropical destination" 
@@ -57,54 +58,57 @@ export default function Home() {
           />
         </motion.div>
 
-        <div className="container mx-auto px-6 max-w-5xl relative z-30 text-center pb-28">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-          >
-            <span className="inline-block py-1 px-3 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-white text-sm font-medium tracking-widest uppercase mb-6">
-              Epic Travel Agent PLC
-            </span>
-          </motion.div>
-          
-          <motion.h1 
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.4 }}
-            className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-6 leading-tight drop-shadow-lg"
-          >
-            The world is <br />
-            <span className="italic text-accent drop-shadow-[0_2px_16px_rgba(0,0,0,0.9)] [text-shadow:0_2px_8px_rgba(0,0,0,0.8),0_0_30px_rgba(0,0,0,0.6)]">within reach</span>
-          </motion.h1>
-          
-          <motion.p 
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.6 }}
-            className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto mb-10 font-light"
-          >
-            Your satisfaction is our priority. Experience the quiet confidence of a travel agency that has sent thousands safely around the globe.
-          </motion.p>
-          
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.8 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4"
-          >
-            <Button size="lg" className="bg-accent hover:bg-accent/90 text-primary font-bold rounded-full px-8 h-14 text-base w-full sm:w-auto shadow-lg hover:shadow-xl transition-all hover:-translate-y-1">
-              Start Your Journey
-            </Button>
-            <Button size="lg" variant="outline" className="bg-white/10 backdrop-blur-md border-white/30 text-white hover:bg-white/20 rounded-full px-8 h-14 text-base w-full sm:w-auto">
-              Explore Destinations
-            </Button>
-          </motion.div>
+        {/* Content: pt clears the fixed navbar, pb clears the wave */}
+        <div className="relative z-30 pt-36 pb-36 px-6 text-center">
+          <div className="max-w-5xl mx-auto">
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+            >
+              <span className="inline-block py-1 px-3 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-white text-sm font-medium tracking-widest uppercase mb-6">
+                Epic Travel Agent PLC
+              </span>
+            </motion.div>
+            
+            <motion.h1 
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.4 }}
+              className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-6 leading-tight drop-shadow-lg"
+            >
+              The world is <br />
+              <span className="italic text-accent drop-shadow-[0_2px_16px_rgba(0,0,0,0.9)] [text-shadow:0_2px_8px_rgba(0,0,0,0.8),0_0_30px_rgba(0,0,0,0.6)]">within reach</span>
+            </motion.h1>
+            
+            <motion.p 
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.6 }}
+              className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto mb-10 font-light"
+            >
+              Your satisfaction is our priority. Experience the quiet confidence of a travel agency that has sent thousands safely around the globe.
+            </motion.p>
+            
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.5 }}
+              className="flex flex-col sm:flex-row items-center justify-center gap-4"
+            >
+              <Button size="lg" className="bg-accent text-white font-bold rounded-full px-10 h-14 text-base w-full sm:w-auto shadow-xl hover:shadow-2xl hover:bg-accent/90 transition-all hover:-translate-y-1">
+                Start Your Journey
+              </Button>
+              <Button size="lg" className="bg-white text-primary font-bold rounded-full px-10 h-14 text-base w-full sm:w-auto shadow-xl hover:bg-white/90 transition-all hover:-translate-y-1">
+                Explore Destinations
+              </Button>
+            </motion.div>
+          </div>
         </div>
 
         {/* Wave Divider */}
-        <div className="absolute bottom-0 left-0 right-0 w-full overflow-hidden line-height-0 z-20">
-          <svg className="relative block w-full h-[50px] md:h-[100px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <div className="relative w-full overflow-hidden z-20 -mt-1">
+          <svg className="block w-full h-[60px] md:h-[100px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
             <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,121.22,192.17,105.74,236.4,94.38,281.07,75.04,321.39,56.44Z" className="fill-background"></path>
           </svg>
         </div>
