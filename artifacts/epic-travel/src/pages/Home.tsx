@@ -75,7 +75,7 @@ export default function Home() {
             className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-6 leading-tight drop-shadow-lg"
           >
             The world is <br />
-            <span className="italic text-accent">within reach</span>
+            <span className="italic text-accent drop-shadow-[0_2px_16px_rgba(0,0,0,0.9)] [text-shadow:0_2px_8px_rgba(0,0,0,0.8),0_0_30px_rgba(0,0,0,0.6)]">within reach</span>
           </motion.h1>
           
           <motion.p 
