@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "CIS89Xn8wHMrAq_LwUhpE"
+uri = "file://artifacts/epic-travel/public/images/hero.png"
+type = "image"
+title = "Tropical island hero image"
+
+[[generated]]
+id = "m91YF-OFmn9ctT865h4hI"
+uri = "file://artifacts/epic-travel/public/images/africa.png"
+type = "image"
+title = "African savanna landscape"
+
+[[generated]]
+id = "ojEtsr0TpSOYyoFpj65ln"
+uri = "file://artifacts/epic-travel/public/images/city.png"
+type = "image"
+title = "Bustling city skyline"
+
+[[generated]]
+id = "_qifLC9OMnMOrBHLYeWj2"
+uri = "file://artifacts/epic-travel/public/images/ocean.png"
+type = "image"
+title = "Serene ocean shore"
+
+[[generated]]
+id = "WFIRIDEkz_woZJzXxjknV"
+uri = "file://artifacts/epic-travel/public/images/hotel.png"
+type = "image"
+title = "Luxury hotel interior"
+
+[[generated]]
+id = "DizJGQhg3J0w2XWuR8dyn"
+uri = "file://artifacts/epic-travel/public/images/lounge.png"
+type = "image"
+title = "First class airport lounge"

@@ -1,0 +1,329 @@
+import React from "react";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
+import { Button } from "@/components/ui/button";
+import { Plane, Compass, Building, Briefcase, Globe, Star, ArrowRight, ShieldCheck, Clock, Award } from "lucide-react";
+
+export default function Home() {
+  const { scrollYProgress } = useScroll();
+  const heroY = useTransform(scrollYProgress, [0, 0.2], [0, 100]);
+  const heroOpacity = useTransform(scrollYProgress, [0, 0.2], [1, 0]);
+
+  const services = [
+    {
+      title: "Airline Ticketing",
+      icon: <Plane className="h-8 w-8 text-accent" />,
+      description: "Seamless bookings with global carriers for the best routes and rates."
+    },
+    {
+      title: "Visa Assistance",
+      icon: <Briefcase className="h-8 w-8 text-accent" />,
+      description: "Expert guidance through complex visa applications for stress-free approvals."
+    },
+    {
+      title: "Hotel Booking",
+      icon: <Building className="h-8 w-8 text-accent" />,
+      description: "From luxury resorts to boutique stays, we secure your perfect accommodation."
+    },
+    {
+      title: "Travel Packages",
+      icon: <Compass className="h-8 w-8 text-accent" />,
+      description: "Curated itineraries designed to immerse you in your destination's culture."
+    },
+    {
+      title: "International Tours",
+      icon: <Globe className="h-8 w-8 text-accent" />,
+      description: "Guided explorations across continents, ensuring safe and memorable adventures."
+    }
+  ];
+
+  return (
+    <div className="min-h-screen bg-background overflow-hidden">
+      <Navbar />
+
+      {/* Hero Section */}
+      <section className="relative h-[100dvh] flex items-center justify-center overflow-hidden">
+        <motion.div 
+          className="absolute inset-0 z-0"
+          style={{ y: heroY, opacity: heroOpacity }}
+        >
+          <div className="absolute inset-0 bg-primary/40 z-10 mix-blend-multiply" />
+          <div className="absolute inset-0 bg-gradient-to-b from-primary/60 via-transparent to-background z-10" />
+          <img 
+            src="/images/hero.png" 
+            alt="Beautiful tropical destination" 
+            className="w-full h-full object-cover"
+          />
+        </motion.div>
+
+        <div className="container mx-auto px-6 max-w-5xl relative z-20 text-center mt-20">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+          >
+            <span className="inline-block py-1 px-3 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-white text-sm font-medium tracking-widest uppercase mb-6">
+              Epic Travel Agent PLC
+            </span>
+          </motion.div>
+          
+          <motion.h1 
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.4 }}
+            className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-6 leading-tight drop-shadow-lg"
+          >
+            The world is <br />
+            <span className="italic text-accent">within reach</span>
+          </motion.h1>
+          
+          <motion.p 
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.6 }}
+            className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto mb-10 font-light"
+          >
+            Your satisfaction is our priority. Experience the quiet confidence of a travel agency that has sent thousands safely around the globe.
+          </motion.p>
+          
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.8 }}
+            className="flex flex-col sm:flex-row items-center justify-center gap-4"
+          >
+            <Button size="lg" className="bg-accent hover:bg-accent/90 text-primary font-bold rounded-full px-8 h-14 text-base w-full sm:w-auto shadow-lg hover:shadow-xl transition-all hover:-translate-y-1">
+              Start Your Journey
+            </Button>
+            <Button size="lg" variant="outline" className="bg-white/10 backdrop-blur-md border-white/30 text-white hover:bg-white/20 rounded-full px-8 h-14 text-base w-full sm:w-auto">
+              Explore Destinations
+            </Button>
+          </motion.div>
+        </div>
+
+        {/* Wave Divider */}
+        <div className="absolute bottom-0 left-0 right-0 w-full overflow-hidden line-height-0 z-20">
+          <svg className="relative block w-full h-[50px] md:h-[100px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,121.22,192.17,105.74,236.4,94.38,281.07,75.04,321.39,56.44Z" className="fill-background"></path>
+          </svg>
+        </div>
+      </section>
+
+      {/* Trust / About Section */}
+      <section id="about" className="py-24 md:py-32 bg-background">
+        <div className="container mx-auto px-6 max-w-7xl">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <motion.div 
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.8 }}
+            >
+              <h2 className="text-sm font-bold text-accent uppercase tracking-widest mb-4">Our Promise</h2>
+              <h3 className="text-4xl md:text-5xl font-serif font-bold text-foreground mb-6 leading-tight">
+                First-class service,<br />global expertise.
+              </h3>
+              <p className="text-muted-foreground text-lg mb-6 leading-relaxed">
+                Based in the heart of Addis Ababa, Epic Travel Agent PLC provides a sanctuary of reliability in the complex world of international travel. We treat every itinerary with the precision of a pilot and the care of a concierge.
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-10">
+                <div className="flex items-start gap-4">
+                  <div className="bg-primary/5 p-3 rounded-full text-primary shrink-0">
+                    <ShieldCheck size={24} />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-foreground mb-1">Trusted Partner</h4>
+                    <p className="text-sm text-muted-foreground">Thousands of secure, successful journeys managed.</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4">
+                  <div className="bg-primary/5 p-3 rounded-full text-primary shrink-0">
+                    <Clock size={24} />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-foreground mb-1">24/7 Support</h4>
+                    <p className="text-sm text-muted-foreground">We are always available when you need us most.</p>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+
+            <motion.div 
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.8 }}
+              className="relative"
+            >
+              <div className="absolute inset-0 bg-primary/10 rounded-[2rem] transform translate-x-4 translate-y-4 -z-10" />
+              <img 
+                src="/images/lounge.png" 
+                alt="First class lounge experience" 
+                className="w-full h-auto rounded-[2rem] shadow-2xl object-cover aspect-[4/3] md:aspect-auto"
+              />
+              
+              {/* Floating Badge */}
+              <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl flex items-center gap-4 max-w-xs border border-border/50">
+                <div className="bg-accent/10 p-3 rounded-full text-accent shrink-0">
+                  <Award size={32} />
+                </div>
+                <div>
+                  <p className="font-serif font-bold text-lg text-primary leading-tight">Excellence</p>
+                  <p className="text-sm text-muted-foreground leading-tight mt-1">Your satisfaction is our priority.</p>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Services Section */}
+      <section id="services" className="py-24 md:py-32 bg-muted/30 relative">
+        <div className="container mx-auto px-6 max-w-7xl relative z-10">
+          <div className="text-center max-w-3xl mx-auto mb-20">
+            <h2 className="text-sm font-bold text-accent uppercase tracking-widest mb-4">What We Do</h2>
+            <h3 className="text-4xl md:text-5xl font-serif font-bold text-foreground mb-6">Comprehensive Travel Solutions</h3>
+            <p className="text-muted-foreground text-lg">
+              From business trips to leisure vacations, our comprehensive suite of services covers every aspect of your journey.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {services.map((service, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+                className="bg-white p-8 rounded-2xl shadow-sm border border-border/50 hover:shadow-xl transition-all duration-300 group hover:-translate-y-1"
+              >
+                <div className="bg-primary/5 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+                  {React.cloneElement(service.icon, { className: "h-8 w-8 text-primary group-hover:text-white transition-colors" })}
+                </div>
+                <h4 className="text-xl font-bold text-foreground mb-3 font-serif">{service.title}</h4>
+                <p className="text-muted-foreground leading-relaxed">
+                  {service.description}
+                </p>
+              </motion.div>
+            ))}
+            
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-50px" }}
+              transition={{ duration: 0.5, delay: 0.5 }}
+              className="bg-primary p-8 rounded-2xl shadow-lg flex flex-col justify-center items-center text-center group relative overflow-hidden"
+            >
+              <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 mix-blend-overlay" />
+              <h4 className="text-2xl font-bold text-white mb-4 font-serif relative z-10">Ready to plan?</h4>
+              <Button className="bg-accent hover:bg-accent/90 text-primary font-bold rounded-full w-full relative z-10">
+                Contact Us Today <ArrowRight className="ml-2 h-4 w-4" />
+              </Button>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Destinations Showcase */}
+      <section id="destinations" className="py-24 md:py-32 bg-primary text-white overflow-hidden relative">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary-foreground/10 via-primary to-primary" />
+        
+        <div className="container mx-auto px-6 max-w-7xl relative z-10">
+          <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+            <div className="max-w-2xl">
+              <h2 className="text-sm font-bold text-accent uppercase tracking-widest mb-4">Destinations</h2>
+              <h3 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4">Discover the extraordinary</h3>
+              <p className="text-white/70 text-lg">
+                Whether you seek the vast plains of Africa or the pulsing energy of modern metropolises, we hold the key.
+              </p>
+            </div>
+            <Button variant="outline" className="border-white/30 text-white hover:bg-white/10 rounded-full">
+              View All Packages
+            </Button>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {[
+              { img: "/images/africa.png", title: "African Safaris", subtitle: "Wild & Untamed" },
+              { img: "/images/city.png", title: "Global Metropolises", subtitle: "Modern Marvels" },
+              { img: "/images/ocean.png", title: "Tropical Retreats", subtitle: "Serene Escapes" }
+            ].map((dest, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, scale: 0.95 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: i * 0.2 }}
+                className="group relative rounded-2xl overflow-hidden aspect-[3/4] cursor-pointer"
+              >
+                <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent z-10 opacity-80 group-hover:opacity-100 transition-opacity duration-500" />
+                <img 
+                  src={dest.img} 
+                  alt={dest.title} 
+                  className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                />
+                <div className="absolute bottom-0 left-0 w-full p-8 z-20 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                  <p className="text-accent font-medium text-sm mb-2">{dest.subtitle}</p>
+                  <h4 className="text-2xl font-serif font-bold text-white">{dest.title}</h4>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CEO Message / Testimonial style */}
+      <section className="py-24 md:py-32 bg-background relative">
+        <div className="container mx-auto px-6 max-w-5xl">
+          <div className="bg-muted/40 rounded-[3rem] p-10 md:p-20 relative border border-border">
+            <div className="absolute -top-10 -right-10 text-primary/10">
+              <Star className="w-40 h-40 fill-current" />
+            </div>
+            
+            <div className="relative z-10">
+              <svg className="w-12 h-12 text-accent mb-8" fill="currentColor" viewBox="0 0 32 32">
+                <path d="M9.352 4C4.456 7.456 1 13.12 1 19.36c0 5.088 3.072 8.064 6.624 8.064 3.36 0 5.856-2.688 5.856-5.856 0-3.168-2.208-5.472-5.088-5.472-.576 0-1.344.096-1.536.192.48-3.264 3.552-7.104 6.624-9.024L9.352 4zm16.512 0c-4.8 3.456-8.256 9.12-8.256 15.36 0 5.088 3.072 8.064 6.624 8.064 3.264 0 5.856-2.688 5.856-5.856 0-3.168-2.304-5.472-5.184-5.472-.576 0-1.248.096-1.44.192.48-3.264 3.456-7.104 6.528-9.024L25.864 4z" />
+              </svg>
+              <h3 className="text-2xl md:text-4xl font-serif font-medium text-foreground leading-relaxed mb-10">
+                "Our mission is to bridge distances and cultures, providing a seamless travel experience where the journey is as remarkable as the destination itself."
+              </h3>
+              <div className="flex items-center gap-4">
+                <div className="w-16 h-16 rounded-full bg-primary/20 flex items-center justify-center font-serif text-xl font-bold text-primary">
+                  NH
+                </div>
+                <div>
+                  <p className="font-bold text-lg text-foreground">Nesru Hussein</p>
+                  <p className="text-muted-foreground text-sm">CEO, Epic Travel Agent PLC</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-24 bg-primary text-center px-6 relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white to-transparent" />
+        <motion.div 
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          className="max-w-3xl mx-auto relative z-10"
+        >
+          <h2 className="text-4xl md:text-6xl font-serif font-bold text-white mb-6">Ready to take off?</h2>
+          <p className="text-white/80 text-lg mb-10">
+            Visit our office in Addis Ababa or contact us today to begin planning your next epic journey.
+          </p>
+          <Button className="bg-accent hover:bg-accent/90 text-primary font-bold rounded-full px-10 h-16 text-lg shadow-xl hover:shadow-2xl transition-all hover:scale-105">
+            Book Your Consultation
+          </Button>
+        </motion.div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+}

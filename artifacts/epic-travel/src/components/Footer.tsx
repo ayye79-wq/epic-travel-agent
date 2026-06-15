@@ -1,0 +1,91 @@
+import React from "react";
+import { Link } from "wouter";
+import logoUrl from "@assets/PHOTO-2024-11-07-09-32-46.jpg_1781542851839.jpeg";
+import { Mail, MapPin, Phone, ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
+
+export function Footer() {
+  return (
+    <footer className="bg-primary text-primary-foreground pt-20 pb-10" id="contact">
+      <div className="container mx-auto px-6 max-w-7xl">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+          <div className="flex flex-col gap-6">
+            <Link href="/" className="flex items-center gap-3 inline-block">
+              <div className="h-14 w-14 rounded-full overflow-hidden bg-white border-2 border-white/20">
+                <img src={logoUrl} alt="Epic Travel Agent PLC" className="h-full w-full object-cover" />
+              </div>
+              <div className="flex flex-col text-white">
+                <span className="font-serif font-bold text-xl leading-tight">EPIC TRAVEL</span>
+                <span className="text-[0.65rem] font-sans tracking-wider uppercase opacity-80">Agent PLC</span>
+              </div>
+            </Link>
+            <p className="text-primary-foreground/80 text-sm leading-relaxed max-w-xs">
+              Your satisfaction is our priority. We help you explore the world with quiet confidence and first-class service.
+            </p>
+          </div>
+
+          <div className="flex flex-col gap-4">
+            <h4 className="font-serif font-semibold text-lg mb-2">Services</h4>
+            <ul className="flex flex-col gap-3 text-sm text-primary-foreground/80">
+              <li className="hover:text-accent transition-colors"><a href="#services">Airline Ticketing</a></li>
+              <li className="hover:text-accent transition-colors"><a href="#services">Visa Assistance</a></li>
+              <li className="hover:text-accent transition-colors"><a href="#services">Hotel Booking</a></li>
+              <li className="hover:text-accent transition-colors"><a href="#services">Travel Packages</a></li>
+              <li className="hover:text-accent transition-colors"><a href="#services">International Tours</a></li>
+            </ul>
+          </div>
+
+          <div className="flex flex-col gap-4">
+            <h4 className="font-serif font-semibold text-lg mb-2">Contact Us</h4>
+            <ul className="flex flex-col gap-4 text-sm text-primary-foreground/80">
+              <li className="flex items-start gap-3">
+                <MapPin size={18} className="text-accent shrink-0 mt-0.5" />
+                <span>TIGIS BLDG 301 BOLE ROAD,<br/>INFRONT OF DEMBEL CITY CENTER,<br/>ADDIS ABABA, ETHIOPIA</span>
+              </li>
+              <li className="flex items-center gap-3">
+                <Phone size={18} className="text-accent shrink-0" />
+                <div className="flex flex-col">
+                  <span>+251 926 829 999</span>
+                  <span>+251 926 839 999</span>
+                  <span>+251 926 879 999</span>
+                </div>
+              </li>
+              <li className="flex items-center gap-3">
+                <Mail size={18} className="text-accent shrink-0" />
+                <span>epictravelagentplc@gmail.com</span>
+              </li>
+            </ul>
+          </div>
+
+          <div className="flex flex-col gap-4">
+            <h4 className="font-serif font-semibold text-lg mb-2">Newsletter</h4>
+            <p className="text-primary-foreground/80 text-sm">Subscribe to receive exclusive travel offers.</p>
+            <div className="flex mt-2">
+              <input 
+                type="email" 
+                placeholder="Your email address" 
+                className="bg-primary-foreground/10 border border-primary-foreground/20 text-white placeholder:text-white/50 px-4 py-2 rounded-l-md w-full focus:outline-none focus:ring-1 focus:ring-accent"
+              />
+              <Button className="rounded-l-none bg-accent hover:bg-accent/90 text-primary font-bold px-4">
+                <ArrowRight size={18} />
+              </Button>
+            </div>
+            <div className="mt-4 pt-4 border-t border-primary-foreground/10">
+              <p className="text-xs text-primary-foreground/60">
+                Nesru Hussein, CEO
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="border-t border-primary-foreground/10 pt-8 pb-4 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-primary-foreground/60">
+          <p>&copy; {new Date().getFullYear()} Epic Travel Agent PLC. All rights reserved.</p>
+          <div className="flex gap-6">
+            <a href="#" className="hover:text-accent transition-colors">Privacy Policy</a>
+            <a href="#" className="hover:text-accent transition-colors">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
