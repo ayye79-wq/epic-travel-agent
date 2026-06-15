@@ -278,7 +278,7 @@ export default function Home() {
       <section className="py-24 md:py-32 bg-background relative">
         <div className="container mx-auto px-6 max-w-5xl">
           <div className="bg-muted/40 rounded-[3rem] p-10 md:p-20 relative border border-border">
-            <div className="absolute -top-10 -right-10 text-primary/10">
+            <div className="absolute -top-8 -right-8 text-accent/20">
               <Star className="w-40 h-40 fill-current" />
             </div>
             
