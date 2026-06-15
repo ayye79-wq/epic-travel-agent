@@ -57,6 +57,7 @@ export function Navbar() {
             </a>
           ))}
           <Button 
+            onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
             className={`rounded-full px-6 font-semibold shadow-md transition-transform hover:scale-105 ${
               isScrolled 
                 ? "bg-primary text-primary-foreground hover:bg-primary/90" 
@@ -96,7 +97,7 @@ export function Navbar() {
                   {link.name}
                 </a>
               ))}
-              <Button className="w-full rounded-full mt-4 h-12 text-base">Book Now</Button>
+              <Button onClick={() => { document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }); setMobileMenuOpen(false); }} className="w-full rounded-full mt-4 h-12 text-base">Book Now</Button>
             </motion.div>
           )}
         </AnimatePresence>
