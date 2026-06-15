@@ -57,7 +57,7 @@ export default function Home() {
           />
         </motion.div>
 
-        <div className="container mx-auto px-6 max-w-5xl relative z-20 text-center mt-20">
+        <div className="container mx-auto px-6 max-w-5xl relative z-30 text-center pb-28">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
