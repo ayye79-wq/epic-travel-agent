@@ -49,7 +49,7 @@ export default function Home() {
           style={{ y: heroY, opacity: heroOpacity }}
         >
           <div className="absolute inset-0 bg-primary/40 z-10 mix-blend-multiply" />
-          <div className="absolute inset-0 bg-gradient-to-b from-primary/60 via-transparent to-background z-10" />
+          <div className="absolute inset-0 bg-gradient-to-b from-primary/60 via-transparent to-primary/70 z-10" />
           <img 
             src="/images/hero.png" 
             alt="Beautiful tropical destination" 
