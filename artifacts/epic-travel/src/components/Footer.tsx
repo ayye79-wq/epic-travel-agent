@@ -1,10 +1,21 @@
-import React from "react";
+import React, { useState } from "react";
 import { Link } from "wouter";
 import logoUrl from "@assets/PHOTO-2024-11-07-09-32-46.jpg_1781542851839.jpeg";
-import { Mail, MapPin, Phone, ArrowRight } from "lucide-react";
+import { Mail, MapPin, Phone, ArrowRight, CheckCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Footer() {
+  const [email, setEmail] = useState("");
+  const [subscribed, setSubscribed] = useState(false);
+
+  const handleSubscribe = () => {
+    if (email && email.includes("@")) {
+      setSubscribed(true);
+      setEmail("");
+      setTimeout(() => setSubscribed(false), 4000);
+    }
+  };
+
   return (
     <footer className="bg-primary text-primary-foreground pt-20 pb-10" id="contact">
       <div className="container mx-auto px-6 max-w-7xl">
@@ -60,16 +71,26 @@ export function Footer() {
           <div className="flex flex-col gap-4">
             <h4 className="font-serif font-semibold text-lg mb-2">Newsletter</h4>
             <p className="text-primary-foreground/80 text-sm">Subscribe to receive exclusive travel offers.</p>
-            <div className="flex mt-2">
-              <input 
-                type="email" 
-                placeholder="Your email address" 
-                className="bg-primary-foreground/10 border border-primary-foreground/20 text-white placeholder:text-white/50 px-4 py-2 rounded-l-md w-full focus:outline-none focus:ring-1 focus:ring-accent"
-              />
-              <Button className="rounded-l-none bg-accent hover:bg-accent/90 text-primary font-bold px-4">
-                <ArrowRight size={18} />
-              </Button>
-            </div>
+            {subscribed ? (
+              <div className="flex items-center gap-2 mt-2 text-accent font-medium text-sm">
+                <CheckCircle size={18} />
+                <span>Thank you for subscribing!</span>
+              </div>
+            ) : (
+              <div className="flex mt-2">
+                <input
+                  type="email"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  onKeyDown={(e) => e.key === "Enter" && handleSubscribe()}
+                  placeholder="Your email address"
+                  className="bg-primary-foreground/10 border border-primary-foreground/20 text-white placeholder:text-white/50 px-4 py-2 rounded-l-md w-full focus:outline-none focus:ring-1 focus:ring-accent"
+                />
+                <Button onClick={handleSubscribe} className="rounded-l-none bg-accent hover:bg-accent/90 text-primary font-bold px-4">
+                  <ArrowRight size={18} />
+                </Button>
+              </div>
+            )}
             <div className="mt-4 pt-4 border-t border-primary-foreground/10">
               <p className="text-xs text-primary-foreground/60">
                 Nesru Hussein, CEO
