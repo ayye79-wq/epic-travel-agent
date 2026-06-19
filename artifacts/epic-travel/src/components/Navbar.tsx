@@ -4,10 +4,12 @@ import { Button } from "@/components/ui/button";
 import logoUrl from "@assets/PHOTO-2024-11-07-09-32-46.jpg_1781542851839.jpeg";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { useBookingModal } from "@/context/BookingModalContext";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = React.useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
+  const { openModal } = useBookingModal();
 
   React.useEffect(() => {
     const handleScroll = () => {
@@ -56,11 +58,11 @@ export function Navbar() {
               {link.name}
             </a>
           ))}
-          <Button 
-            onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+          <Button
+            onClick={openModal}
             className={`rounded-full px-6 font-semibold shadow-md transition-transform hover:scale-105 ${
-              isScrolled 
-                ? "bg-primary text-primary-foreground hover:bg-primary/90" 
+              isScrolled
+                ? "bg-primary text-primary-foreground hover:bg-primary/90"
                 : "bg-white text-primary hover:bg-white/90"
             }`}
           >
@@ -97,7 +99,12 @@ export function Navbar() {
                   {link.name}
                 </a>
               ))}
-              <Button onClick={() => { document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }); setMobileMenuOpen(false); }} className="w-full rounded-full mt-4 h-12 text-base">Book Now</Button>
+              <Button
+                onClick={() => { openModal(); setMobileMenuOpen(false); }}
+                className="w-full rounded-full mt-4 h-12 text-base"
+              >
+                Book Now
+              </Button>
             </motion.div>
           )}
         </AnimatePresence>

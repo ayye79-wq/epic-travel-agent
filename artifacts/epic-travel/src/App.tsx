@@ -6,6 +6,8 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import TermsOfService from "@/pages/TermsOfService";
+import { BookingModalProvider } from "@/context/BookingModalContext";
+import { BookingModal } from "@/components/BookingModal";
 
 const queryClient = new QueryClient();
 
@@ -24,10 +26,13 @@ function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
-          <Router />
-        </WouterRouter>
-        <Toaster />
+        <BookingModalProvider>
+          <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
+            <Router />
+          </WouterRouter>
+          <BookingModal />
+          <Toaster />
+        </BookingModalProvider>
       </TooltipProvider>
     </QueryClientProvider>
   );

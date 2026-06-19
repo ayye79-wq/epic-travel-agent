@@ -4,10 +4,12 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Plane, Compass, Building, Briefcase, Globe, Star, ArrowRight, ShieldCheck, Clock, Award } from "lucide-react";
+import { useBookingModal } from "@/context/BookingModalContext";
 
 export default function Home() {
   const { scrollYProgress } = useScroll();
   const heroY = useTransform(scrollYProgress, [0, 0.2], [0, 100]);
+  const { openModal } = useBookingModal();
   const heroOpacity = useTransform(scrollYProgress, [0, 0.2], [1, 0]);
 
   const services = [
@@ -96,7 +98,7 @@ export default function Home() {
               transition={{ duration: 0.6, delay: 0.5 }}
               className="flex flex-col sm:flex-row items-center justify-center gap-4"
             >
-              <Button size="lg" onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })} className="bg-accent text-white font-bold rounded-full px-10 h-14 text-base w-full sm:w-auto shadow-xl hover:shadow-2xl hover:bg-accent/90 transition-all hover:-translate-y-1">
+              <Button size="lg" onClick={openModal} className="bg-accent text-white font-bold rounded-full px-10 h-14 text-base w-full sm:w-auto shadow-xl hover:shadow-2xl hover:bg-accent/90 transition-all hover:-translate-y-1">
                 Start Your Journey
               </Button>
               <Button size="lg" onClick={() => document.getElementById('destinations')?.scrollIntoView({ behavior: 'smooth' })} className="bg-white text-primary font-bold rounded-full px-10 h-14 text-base w-full sm:w-auto shadow-xl hover:bg-white/90 transition-all hover:-translate-y-1">
@@ -222,7 +224,7 @@ export default function Home() {
             >
               <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 mix-blend-overlay" />
               <h4 className="text-2xl font-bold text-white mb-4 font-serif relative z-10">Ready to plan?</h4>
-              <Button onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })} className="bg-accent hover:bg-accent/90 text-primary font-bold rounded-full w-full relative z-10">
+              <Button onClick={openModal} className="bg-accent hover:bg-accent/90 text-primary font-bold rounded-full w-full relative z-10">
                 Contact Us Today <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
             </motion.div>
@@ -243,7 +245,7 @@ export default function Home() {
                 Whether you seek the vast plains of Africa or the pulsing energy of modern metropolises, we hold the key.
               </p>
             </div>
-            <Button variant="outline" onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })} className="border-white/30 text-white hover:bg-white/10 rounded-full">
+            <Button variant="outline" onClick={openModal} className="border-white/30 text-white hover:bg-white/10 rounded-full">
               View All Packages
             </Button>
           </div>
@@ -321,7 +323,7 @@ export default function Home() {
           <p className="text-white/80 text-lg mb-10">
             Visit our office in Addis Ababa or contact us today to begin planning your next epic journey.
           </p>
-          <Button onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })} className="bg-accent hover:bg-accent/90 text-primary font-bold rounded-full px-10 h-16 text-lg shadow-xl hover:shadow-2xl transition-all hover:scale-105">
+          <Button onClick={openModal} className="bg-accent hover:bg-accent/90 text-primary font-bold rounded-full px-10 h-16 text-lg shadow-xl hover:shadow-2xl transition-all hover:scale-105">
             Book Your Consultation
           </Button>
         </motion.div>
