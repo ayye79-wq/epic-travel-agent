@@ -116,6 +116,55 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Airline Partners Strip */}
+      <section className="bg-white border-y border-border/40 py-6 overflow-hidden">
+        <p className="text-center text-xs font-bold text-muted-foreground/60 uppercase tracking-widest mb-5">Our Airline Partners</p>
+        <div className="relative w-full overflow-hidden">
+          <div className="flex items-center gap-10 animate-marquee w-max">
+            {[
+              { code: "ET", name: "Ethiopian Airlines" },
+              { code: "EK", name: "Emirates" },
+              { code: "TK", name: "Turkish Airlines" },
+              { code: "QR", name: "Qatar Airways" },
+              { code: "FZ", name: "Flydubai" },
+              { code: "MS", name: "EgyptAir" },
+              { code: "KQ", name: "Kenya Airways" },
+              { code: "SV", name: "Saudia" },
+              { code: "WY", name: "Oman Air" },
+              { code: "GF", name: "Gulf Air" },
+              { code: "AT", name: "Royal Air Maroc" },
+              { code: "RJ", name: "Royal Jordanian" },
+              { code: "ET", name: "Ethiopian Airlines" },
+              { code: "EK", name: "Emirates" },
+              { code: "TK", name: "Turkish Airlines" },
+              { code: "QR", name: "Qatar Airways" },
+              { code: "FZ", name: "Flydubai" },
+              { code: "MS", name: "EgyptAir" },
+              { code: "KQ", name: "Kenya Airways" },
+              { code: "SV", name: "Saudia" },
+              { code: "WY", name: "Oman Air" },
+              { code: "GF", name: "Gulf Air" },
+              { code: "AT", name: "Royal Air Maroc" },
+              { code: "RJ", name: "Royal Jordanian" },
+            ].map((airline, i) => (
+              <div key={i} className="flex flex-col items-center gap-2 shrink-0 group">
+                <div className="h-12 w-20 flex items-center justify-center">
+                  <img
+                    src={`https://images.kiwi.com/airlines/64/${airline.code}.png`}
+                    alt={airline.name}
+                    className="max-h-10 max-w-[72px] object-contain opacity-60 group-hover:opacity-100 transition-opacity duration-300 grayscale group-hover:grayscale-0"
+                    onError={(e) => {
+                      (e.target as HTMLImageElement).style.display = "none";
+                    }}
+                  />
+                </div>
+                <span className="text-[10px] text-muted-foreground/50 group-hover:text-muted-foreground transition-colors whitespace-nowrap">{airline.name}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Trust / About Section */}
       <section id="about" className="py-24 md:py-32 bg-background">
         <div className="container mx-auto px-6 max-w-7xl">
