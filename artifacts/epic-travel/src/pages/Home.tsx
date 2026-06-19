@@ -219,8 +219,8 @@ export default function Home() {
             >
               <div className="absolute inset-0 bg-primary/10 rounded-[2rem] transform translate-x-4 translate-y-4 -z-10" />
               <img 
-                src="/images/lounge.png" 
-                alt="First class lounge experience" 
+                src={office1} 
+                alt="Epic Travel Agent PLC office, Addis Ababa" 
                 className="w-full h-auto rounded-[2rem] shadow-2xl object-cover aspect-[4/3] md:aspect-auto"
               />
               
