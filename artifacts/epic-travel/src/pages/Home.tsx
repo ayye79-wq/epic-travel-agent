@@ -172,7 +172,7 @@ export default function Home() {
       </section>
 
       {/* Trust / About Section */}
-      <section id="about" className="py-24 md:py-32 bg-background">
+      <section id="about" className="pt-24 md:pt-32 pb-12 bg-background">
         <div className="container mx-auto px-6 max-w-7xl">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <motion.div 
@@ -240,7 +240,7 @@ export default function Home() {
       </section>
 
       {/* Services Section */}
-      <section id="services" className="py-24 md:py-32 bg-muted/30 relative">
+      <section id="services" className="pt-12 pb-24 md:pb-32 bg-muted/30 relative">
         <div className="container mx-auto px-6 max-w-7xl relative z-10">
           <div className="text-center max-w-3xl mx-auto mb-20">
             <h2 className="text-sm font-bold text-accent uppercase tracking-widest mb-4">What We Do</h2>
