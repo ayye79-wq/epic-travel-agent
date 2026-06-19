@@ -8,6 +8,7 @@ import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import TermsOfService from "@/pages/TermsOfService";
 import { BookingModalProvider } from "@/context/BookingModalContext";
 import { BookingModal } from "@/components/BookingModal";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const queryClient = new QueryClient();
 
@@ -31,6 +32,7 @@ function App() {
             <Router />
           </WouterRouter>
           <BookingModal />
+          <WhatsAppButton />
           <Toaster />
         </BookingModalProvider>
       </TooltipProvider>

@@ -64,10 +64,19 @@ export function BookingModal() {
     setErrors(prev => ({ ...prev, [e.target.name]: undefined }));
   }
 
-  function handleSubmit(e: React.FormEvent) {
+  async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     const e2 = validate();
     if (Object.keys(e2).length > 0) { setErrors(e2); return; }
+    try {
+      await fetch("/api/enquiry", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+    } catch {
+      // silently continue — show confirmation regardless
+    }
     setSubmitted(true);
   }
 
