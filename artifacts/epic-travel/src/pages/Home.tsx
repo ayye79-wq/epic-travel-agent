@@ -295,10 +295,10 @@ export default function Home() {
               </h3>
               <div className="flex items-center gap-4">
                 <div className="w-16 h-16 rounded-full bg-primary/20 flex items-center justify-center font-serif text-xl font-bold text-primary">
-                  NH
+                  AH
                 </div>
                 <div>
-                  <p className="font-bold text-lg text-foreground">Nesru Hussein</p>
+                  <p className="font-bold text-lg text-foreground">Abdurezack Hussien</p>
                   <p className="text-muted-foreground text-sm">CEO, Epic Travel Agent PLC</p>
                 </div>
               </div>

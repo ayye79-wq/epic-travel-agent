@@ -93,7 +93,7 @@ export function Footer() {
             )}
             <div className="mt-4 pt-4 border-t border-primary-foreground/10">
               <p className="text-xs text-primary-foreground/60">
-                Nesru Hussein, CEO
+                Abdurezack Hussien, CEO
               </p>
             </div>
           </div>
