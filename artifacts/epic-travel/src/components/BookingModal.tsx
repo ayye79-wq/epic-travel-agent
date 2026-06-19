@@ -124,7 +124,7 @@ export function BookingModal() {
                   </div>
                   <h3 className="font-serif text-2xl font-bold text-primary">Thank you, {form.name.split(" ")[0]}!</h3>
                   <p className="text-muted-foreground text-sm max-w-xs">
-                    We've received your enquiry. Our team will contact you shortly on <strong>{form.phone}</strong> or at <strong>{form.email}</strong>.
+                    We've received your enquiry — thank you for reaching out! We will get back to you as soon as possible on <strong>{form.phone}</strong> or at <strong>{form.email}</strong>.
                   </p>
                   <div className="mt-4 p-4 bg-primary/5 rounded-2xl w-full text-left text-sm space-y-2 text-foreground/70">
                     <p className="flex items-center gap-2"><Phone size={14} className="text-accent" /> +251 926 829 999 / +251 926 839 999</p>
