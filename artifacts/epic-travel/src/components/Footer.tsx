@@ -102,8 +102,8 @@ export function Footer() {
         <div className="border-t border-primary-foreground/10 pt-8 pb-4 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-primary-foreground/60">
           <p>&copy; {new Date().getFullYear()} Epic Travel Agent PLC. All rights reserved.</p>
           <div className="flex gap-6">
-            <a href="#" className="hover:text-accent transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-accent transition-colors">Terms of Service</a>
+            <Link href="/privacy-policy" className="hover:text-accent transition-colors">Privacy Policy</Link>
+            <Link href="/terms-of-service" className="hover:text-accent transition-colors">Terms of Service</Link>
           </div>
         </div>
       </div>
