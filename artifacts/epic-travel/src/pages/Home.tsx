@@ -126,45 +126,47 @@ export default function Home() {
       <section className="bg-white border-y border-border/40 py-6 overflow-hidden">
         <p className="text-center text-xs font-bold text-muted-foreground/60 uppercase tracking-widest mb-5">Our Airline Partners</p>
         <div className="relative w-full overflow-hidden">
-          <div className="flex items-center gap-10 animate-marquee w-max">
+          <div className="flex items-center gap-12 animate-marquee w-max">
             {[
-              { code: "ET", name: "Ethiopian Airlines" },
-              { code: "EK", name: "Emirates" },
-              { code: "TK", name: "Turkish Airlines" },
-              { code: "QR", name: "Qatar Airways" },
-              { code: "FZ", name: "Flydubai" },
-              { code: "MS", name: "EgyptAir" },
-              { code: "KQ", name: "Kenya Airways" },
-              { code: "SV", name: "Saudia" },
-              { code: "WY", name: "Oman Air" },
-              { code: "GF", name: "Gulf Air" },
-              { code: "AT", name: "Royal Air Maroc" },
-              { code: "RJ", name: "Royal Jordanian" },
-              { code: "ET", name: "Ethiopian Airlines" },
-              { code: "EK", name: "Emirates" },
-              { code: "TK", name: "Turkish Airlines" },
-              { code: "QR", name: "Qatar Airways" },
-              { code: "FZ", name: "Flydubai" },
-              { code: "MS", name: "EgyptAir" },
-              { code: "KQ", name: "Kenya Airways" },
-              { code: "SV", name: "Saudia" },
-              { code: "WY", name: "Oman Air" },
-              { code: "GF", name: "Gulf Air" },
-              { code: "AT", name: "Royal Air Maroc" },
-              { code: "RJ", name: "Royal Jordanian" },
+              { code: "EK", name: "Emirates",           domain: "emirates.com" },
+              { code: "ET", name: "Ethiopian Airlines", domain: "ethiopianairlines.com" },
+              { code: "QR", name: "Qatar Airways",      domain: "qatarairways.com" },
+              { code: "SV", name: "Saudia",             domain: "saudia.com" },
+              { code: "MS", name: "EgyptAir",           domain: "egyptair.com" },
+              { code: "FZ", name: "flydubai",           domain: "flydubai.com" },
+              { code: "TK", name: "Turkish Airlines",   domain: "turkishairlines.com" },
+              { code: "G9", name: "Air Arabia",         domain: "airarabia.com" },
+              { code: "EY", name: "Etihad Airways",     domain: "etihad.com" },
+              { code: "KQ", name: "Kenya Airways",      domain: "kenya-airways.com" },
+              { code: "EK", name: "Emirates",           domain: "emirates.com" },
+              { code: "ET", name: "Ethiopian Airlines", domain: "ethiopianairlines.com" },
+              { code: "QR", name: "Qatar Airways",      domain: "qatarairways.com" },
+              { code: "SV", name: "Saudia",             domain: "saudia.com" },
+              { code: "MS", name: "EgyptAir",           domain: "egyptair.com" },
+              { code: "FZ", name: "flydubai",           domain: "flydubai.com" },
+              { code: "TK", name: "Turkish Airlines",   domain: "turkishairlines.com" },
+              { code: "G9", name: "Air Arabia",         domain: "airarabia.com" },
+              { code: "EY", name: "Etihad Airways",     domain: "etihad.com" },
+              { code: "KQ", name: "Kenya Airways",      domain: "kenya-airways.com" },
             ].map((airline, i) => (
               <div key={i} className="flex flex-col items-center gap-2 shrink-0 group">
-                <div className="h-12 w-20 flex items-center justify-center">
+                <div className="h-14 w-24 flex items-center justify-center">
                   <img
-                    src={`https://images.kiwi.com/airlines/64/${airline.code}.png`}
+                    src={`https://www.gstatic.com/flights/airline_logos/70px/${airline.code}.png`}
                     alt={airline.name}
-                    className="max-h-10 max-w-[72px] object-contain opacity-60 group-hover:opacity-100 transition-opacity duration-300 grayscale group-hover:grayscale-0"
+                    className="max-h-12 max-w-[88px] object-contain transition-transform duration-300 group-hover:scale-110"
                     onError={(e) => {
-                      (e.target as HTMLImageElement).style.display = "none";
+                      const img = e.target as HTMLImageElement;
+                      if (!img.dataset.fallback) {
+                        img.dataset.fallback = "1";
+                        img.src = `https://images.kiwi.com/airlines/64/${airline.code}.png`;
+                      } else {
+                        img.style.display = "none";
+                      }
                     }}
                   />
                 </div>
-                <span className="text-[10px] text-muted-foreground/50 group-hover:text-muted-foreground transition-colors whitespace-nowrap">{airline.name}</span>
+                <span className="text-[10px] font-medium text-muted-foreground/60 group-hover:text-primary transition-colors whitespace-nowrap">{airline.name}</span>
               </div>
             ))}
           </div>
