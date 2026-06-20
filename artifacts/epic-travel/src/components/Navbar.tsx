@@ -36,12 +36,12 @@ export function Navbar() {
     >
       <div className="container mx-auto px-6 max-w-7xl flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 z-50 relative">
-          <div className="h-12 w-12 rounded-full overflow-hidden border-2 border-primary/20 bg-white">
+          <div className="h-16 w-16 rounded-full overflow-hidden border-2 border-primary/20 bg-white shrink-0">
             <img src={logoUrl} alt="Epic Travel Agent PLC" className="h-full w-full object-cover" />
           </div>
           <div className={`flex flex-col ${isScrolled ? "text-primary" : "text-white"}`}>
-            <span className="font-serif font-bold text-lg leading-tight tracking-tight">EPIC TRAVEL</span>
-            <span className="text-[0.6rem] font-sans tracking-wider uppercase opacity-80">Agent PLC</span>
+            <span className="font-serif font-extrabold text-xl leading-tight tracking-tight">EPIC TRAVEL</span>
+            <span className="text-[0.65rem] font-sans tracking-widest uppercase opacity-80 font-semibold">Agent PLC</span>
           </div>
         </Link>
 
