@@ -365,7 +365,7 @@ export default function Home() {
       </section>
 
       {/* Office Gallery Section */}
-      <section className="py-20 md:py-24 bg-muted/20">
+      <section className="pt-10 pb-20 md:pb-24 bg-muted/20">
         <div className="container mx-auto px-6 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -418,7 +418,7 @@ export default function Home() {
               { src: office5, alt: "Reception waiting area" },
               { src: office4, alt: "CEO office" },
               { src: office2, alt: "Reception desk" },
-              { src: office6, alt: "Manager office" },
+              { src: office6, alt: "Manager office", wide: true },
             ].map((photo, i) => (
               <motion.div
                 key={i}
@@ -426,7 +426,7 @@ export default function Home() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: 0.1 * (i + 1) }}
-                className="rounded-2xl overflow-hidden aspect-square group relative"
+                className={`rounded-2xl overflow-hidden group relative ${"wide" in photo && photo.wide ? "col-span-2 md:col-span-3 aspect-video" : "aspect-square"}`}
               >
                 <img src={photo.src} alt={photo.alt} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
