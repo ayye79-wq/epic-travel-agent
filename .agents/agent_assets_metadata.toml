@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "CIS89Xn8wHMrAq_LwUhpE"
@@ -36,3 +35,9 @@ id = "DizJGQhg3J0w2XWuR8dyn"
 uri = "file://artifacts/epic-travel/public/images/lounge.png"
 type = "image"
 title = "First class airport lounge"
+
+[[outputs]]
+id = "rCsKcLHxIx5tdFyPks1ee"
+uri = "file://Epic_Travel_Payment_Proposal.pdf"
+type = "pdf"
+title = "Epic Travel — Online Payment System Proposal"
