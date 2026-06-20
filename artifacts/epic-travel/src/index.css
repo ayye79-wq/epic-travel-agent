@@ -279,3 +279,14 @@
 .animate-marquee:hover {
   animation-play-state: paused;
 }
+
+/* Hide Replit badge & feedback button */
+#replit-badge,
+.__replit-badge,
+[data-replit-badge],
+iframe[src*="replit.com/badge"],
+iframe[src*="replit.com/feedback"] {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
