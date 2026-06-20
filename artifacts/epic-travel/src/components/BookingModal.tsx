@@ -152,7 +152,7 @@ export function BookingModal() {
                       name="name"
                       value={form.name}
                       onChange={handleChange}
-                      placeholder="e.g. Abebe Girma"
+                      placeholder="e.g. Kayo Kassim"
                       className={`w-full border rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-accent ${errors.name ? "border-red-400" : "border-border"}`}
                     />
                     {errors.name && <p className="text-red-500 text-xs mt-1">{errors.name}</p>}
