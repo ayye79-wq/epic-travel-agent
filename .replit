@@ -30,3 +30,8 @@ externalPort = 8081
 [[ports]]
 localPort = 19388
 externalPort = 80
+
+[userenv]
+
+[userenv.shared]
+GMAIL_USER = "epictravelagentplc@gmail.com"
