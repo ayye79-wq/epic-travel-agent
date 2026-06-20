@@ -72,7 +72,7 @@ export default function TermsOfService() {
                 Cancellation policies vary depending on the airline, hotel, or tour operator involved. We will communicate the applicable policy at the time of booking.
               </p>
               <ul className="list-disc pl-6 mt-3 space-y-2">
-                <li>Cancellation requests must be submitted in writing to <a href="mailto:epictravelagentplc@gmail.com" className="text-accent hover:underline">epictravelagentplc@gmail.com</a>.</li>
+                <li>Cancellation requests must be submitted in writing to <a href="mailto:info@epictagent.com" className="text-accent hover:underline">info@epictagent.com</a> or <a href="mailto:epictravelagentplc@gmail.com" className="text-accent hover:underline">epictravelagentplc@gmail.com</a>.</li>
                 <li>Refunds, where applicable, will be processed within the timeframe specified by the relevant service provider.</li>
                 <li>Service fees charged by Epic Travel Agent PLC are generally non-refundable unless otherwise stated.</li>
                 <li>We are not responsible for refunds on non-refundable tickets or bookings as defined by the airline or service provider.</li>
@@ -141,7 +141,7 @@ export default function TermsOfService() {
                 <p>TIGIS BLDG 301 Bole Road, Infront of Dembel City Center</p>
                 <p>Addis Ababa, Ethiopia</p>
                 <p>Phone: +251 926 829 999</p>
-                <p>Email: <a href="mailto:epictravelagentplc@gmail.com" className="text-accent hover:underline">epictravelagentplc@gmail.com</a></p>
+                <p>Email: <a href="mailto:info@epictagent.com" className="text-accent hover:underline">info@epictagent.com</a> / <a href="mailto:epictravelagentplc@gmail.com" className="text-accent hover:underline">epictravelagentplc@gmail.com</a></p>
               </address>
             </section>
 

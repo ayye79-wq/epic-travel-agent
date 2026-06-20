@@ -74,9 +74,12 @@ export function Footer() {
                   <span>+251 926 879 999</span>
                 </div>
               </li>
-              <li className="flex items-center gap-3">
-                <Mail size={18} className="text-accent shrink-0" />
-                <span>epictravelagentplc@gmail.com</span>
+              <li className="flex items-start gap-3">
+                <Mail size={18} className="text-accent shrink-0 mt-0.5" />
+                <div className="flex flex-col gap-0.5">
+                  <a href="mailto:info@epictagent.com" className="hover:text-accent transition-colors">info@epictagent.com</a>
+                  <a href="mailto:epictravelagentplc@gmail.com" className="hover:text-accent transition-colors">epictravelagentplc@gmail.com</a>
+                </div>
               </li>
             </ul>
           </div>

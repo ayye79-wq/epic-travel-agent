@@ -92,7 +92,7 @@ export default function PrivacyPolicy() {
                 <li>Withdraw consent to marketing communications at any time.</li>
                 <li>Lodge a complaint with relevant data protection authorities.</li>
               </ul>
-              <p className="mt-3">To exercise any of these rights, please contact us at <a href="mailto:epictravelagentplc@gmail.com" className="text-accent hover:underline">epictravelagentplc@gmail.com</a>.</p>
+              <p className="mt-3">To exercise any of these rights, please contact us at <a href="mailto:info@epictagent.com" className="text-accent hover:underline">info@epictagent.com</a> or <a href="mailto:epictravelagentplc@gmail.com" className="text-accent hover:underline">epictravelagentplc@gmail.com</a>.</p>
             </section>
 
             <section>
@@ -124,7 +124,7 @@ export default function PrivacyPolicy() {
                 <p>TIGIS BLDG 301 Bole Road, Infront of Dembel City Center</p>
                 <p>Addis Ababa, Ethiopia</p>
                 <p>Phone: +251 926 829 999</p>
-                <p>Email: <a href="mailto:epictravelagentplc@gmail.com" className="text-accent hover:underline">epictravelagentplc@gmail.com</a></p>
+                <p>Email: <a href="mailto:info@epictagent.com" className="text-accent hover:underline">info@epictagent.com</a> / <a href="mailto:epictravelagentplc@gmail.com" className="text-accent hover:underline">epictravelagentplc@gmail.com</a></p>
               </address>
             </section>
 

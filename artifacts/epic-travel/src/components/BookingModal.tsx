@@ -137,6 +137,7 @@ export function BookingModal() {
                   </p>
                   <div className="mt-4 p-4 bg-primary/5 rounded-2xl w-full text-left text-sm space-y-2 text-foreground/70">
                     <p className="flex items-center gap-2"><Phone size={14} className="text-accent" /> +251 926 829 999 / +251 926 839 999</p>
+                    <p className="flex items-center gap-2"><Mail size={14} className="text-accent" /> info@epictagent.com</p>
                     <p className="flex items-center gap-2"><Mail size={14} className="text-accent" /> epictravelagentplc@gmail.com</p>
                   </div>
                   <Button onClick={handleClose} className="mt-2 rounded-full px-8 bg-primary hover:bg-primary/90">
