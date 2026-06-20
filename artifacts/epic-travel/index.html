@@ -31,6 +31,32 @@
         pointer-events: none !important;
       }
     </style>
+    <script>
+      (function() {
+        function removeReplitWidgets() {
+          var keywords = ['replit', 'feedback', 'Share your feedback'];
+          document.querySelectorAll('div, iframe, section, aside').forEach(function(el) {
+            var txt = el.innerText || el.textContent || '';
+            var src = el.src || '';
+            var cls = el.className || '';
+            var id  = el.id || '';
+            if (
+              src.includes('replit') ||
+              cls.includes('replit') ||
+              id.includes('replit') ||
+              txt.includes('Share your feedback') ||
+              txt.includes('Help improve this app')
+            ) {
+              el.style.setProperty('display', 'none', 'important');
+            }
+          });
+        }
+        var observer = new MutationObserver(removeReplitWidgets);
+        observer.observe(document.documentElement, { childList: true, subtree: true });
+        document.addEventListener('DOMContentLoaded', removeReplitWidgets);
+        window.addEventListener('load', removeReplitWidgets);
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
