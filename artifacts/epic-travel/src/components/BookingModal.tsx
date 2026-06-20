@@ -117,7 +117,7 @@ export function BookingModal() {
               </button>
               <h2 className="font-serif text-2xl font-bold mb-1">Plan Your Journey</h2>
               <p className="text-white/70 text-sm">
-                Fill in your details and our team will follow up within 24 hours.
+                Fill in your details and our team will follow up within 10 minutes.
               </p>
             </div>
 
@@ -256,7 +256,7 @@ export function BookingModal() {
                     <Send size={16} className="mr-2" /> Send Enquiry
                   </Button>
                   <p className="text-center text-xs text-muted-foreground">
-                    We'll reply by phone or email — usually within 24 hours.
+                    We'll reply by phone or email — usually within 10 minutes.
                   </p>
                 </form>
               )}
