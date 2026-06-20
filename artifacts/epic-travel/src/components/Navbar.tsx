@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import logoUrl from "@assets/PHOTO-2024-11-07-09-32-46.jpg_1781542851839.jpeg";
+import logoUrl from "@assets/image_1781972760517.png";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useBookingModal } from "@/context/BookingModalContext";

@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "wouter";
-import logoUrl from "@assets/PHOTO-2024-11-07-09-32-46.jpg_1781542851839.jpeg";
+import logoUrl from "@assets/image_1781972760517.png";
 import { Mail, MapPin, Phone, ArrowRight, CheckCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
