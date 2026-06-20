@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 
-const WHATSAPP_NUMBER = "2519268299991";
+const WHATSAPP_NUMBER = "251926849999";
 const WHATSAPP_MESSAGE = encodeURIComponent("Hello! I'm interested in your travel services.");
 
 export function WhatsAppButton() {
