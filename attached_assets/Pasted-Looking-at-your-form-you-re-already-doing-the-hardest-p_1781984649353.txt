@@ -1,0 +1,118 @@
+Looking at your form, you're already doing the hardest part correctly: capturing leads. The next step is turning those leads into paid bookings.
+
+For an Addis Ababa–based travel company, I would not start with live airline booking integration. It is expensive, complex, and creates support headaches.
+
+Instead, I would do this:
+
+Option 1 (Recommended): Quote → Pay Deposit → Confirm
+
+Current flow:
+
+Customer fills out your form.
+Staff prepares itinerary.
+Customer receives quote.
+Customer pays online deposit.
+Staff confirms booking.
+
+Payment methods:
+
+Chapa
+ArifPay
+SantimPay
+Bank transfer
+
+This is how many successful African tour operators start.
+
+Option 2: Full Online Payment
+
+After your staff creates the itinerary:
+
+Customer receives email
+↓
+Review itinerary
+↓
+Click Pay Now
+↓
+Payment gateway
+↓
+Payment confirmation
+↓
+Invoice generated
+↓
+Booking status = Paid
+What I would build
+
+Your form already collects:
+
+✅ Name
+✅ Phone
+✅ Email
+✅ Destination
+✅ Travel Date
+✅ Travelers
+✅ Notes
+
+Add:
+
+Budget range
+Nationality
+Passport country
+WhatsApp number
+Payment status
+Lead source
+Database
+Customers
+Trips
+Quotes
+Payments
+Invoices
+
+You could easily build this in Django (the same technology as Oromo Legacy Wall).
+
+For Ethiopian customers
+
+Use:
+
+Telebirr
+CBE Birr
+Chapa gateway
+For international customers
+
+Use:
+
+Visa
+Mastercard
+Apple Pay (through gateway if supported)
+International cards through Chapa
+What I would avoid
+
+❌ Direct airline ticketing at the beginning
+
+Instead:
+
+Collect request.
+Agent finds flight.
+Send quote.
+Customer pays.
+Agent issues ticket.
+
+This is simpler and often more profitable.
+
+If this is your friend's company
+
+The model I would propose is:
+
+Epic Travel
+
+Public website
+Lead capture form (already done)
+CRM dashboard
+Automated quotes
+Chapa payment integration
+PDF invoice generation
+WhatsApp notifications
+Customer portal
+
+This can be built for a few thousand dollars and would immediately modernize operations without the complexity of becoming an online travel agency like Expedia.
+
+One question: Is the company already licensed in Ethiopia and has a merchant account with a local bank? That answer determines whether Chapa can be integrated immediately or whether they need to establish the payment-processing side first.
