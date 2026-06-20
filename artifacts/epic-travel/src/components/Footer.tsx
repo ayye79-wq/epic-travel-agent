@@ -112,6 +112,20 @@ export function Footer() {
           </div>
         </div>
 
+        {/* Google Maps Embed */}
+        <div className="mb-10 rounded-2xl overflow-hidden border border-primary-foreground/10">
+          <iframe
+            title="Epic Travel Agent PLC Office Location"
+            src="https://maps.google.com/maps?q=Dembel+City+Center+Bole+Road+Addis+Ababa+Ethiopia&output=embed"
+            width="100%"
+            height="280"
+            style={{ border: 0 }}
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+        </div>
+
         <div className="border-t border-primary-foreground/10 pt-8 pb-4 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-primary-foreground/60">
           <p>&copy; {new Date().getFullYear()} Epic Travel Agent PLC. All rights reserved.</p>
           <div className="flex gap-6">

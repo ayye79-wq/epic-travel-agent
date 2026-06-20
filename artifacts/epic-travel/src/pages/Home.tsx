@@ -364,6 +364,70 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Testimonials Section */}
+      <section className="py-20 md:py-24 bg-muted/30">
+        <div className="container mx-auto px-6 max-w-7xl">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="text-center max-w-2xl mx-auto mb-14"
+          >
+            <h2 className="text-sm font-bold text-accent uppercase tracking-widest mb-4">What Clients Say</h2>
+            <h3 className="text-4xl md:text-5xl font-serif font-bold text-foreground">Trusted by travellers worldwide</h3>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {[
+              {
+                quote: "Epic Travel made our Dubai trip completely stress-free. They handled everything — visas, tickets, hotel — and we just showed up and enjoyed. Highly recommended!",
+                name: "Meron Tadesse",
+                role: "Family Trip to Dubai",
+                initials: "MT",
+              },
+              {
+                quote: "I was nervous about my Schengen visa but the team guided me through every document. Got it approved first try. Professional and very patient staff.",
+                name: "Yonas Bekele",
+                role: "Business Travel, Germany",
+                initials: "YB",
+              },
+              {
+                quote: "Booked our honeymoon package through Epic Travel and it was perfect. The Maldives resort they recommended was beyond expectations. Thank you!",
+                name: "Hana & Samuel",
+                role: "Honeymoon Package",
+                initials: "HS",
+              },
+            ].map((t, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: i * 0.15 }}
+                className="bg-white rounded-3xl p-8 shadow-sm border border-border/50 flex flex-col gap-6"
+              >
+                <div className="flex gap-1">
+                  {[...Array(5)].map((_, s) => (
+                    <Star key={s} size={16} className="text-accent fill-accent" />
+                  ))}
+                </div>
+                <p className="text-muted-foreground leading-relaxed text-sm flex-1">"{t.quote}"</p>
+                <div className="flex items-center gap-3 pt-4 border-t border-border/40">
+                  <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold text-sm shrink-0">
+                    {t.initials}
+                  </div>
+                  <div>
+                    <p className="font-semibold text-sm text-foreground">{t.name}</p>
+                    <p className="text-xs text-muted-foreground">{t.role}</p>
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Office Gallery Section */}
       <section className="pt-10 pb-20 md:pb-24 bg-muted/20">
         <div className="container mx-auto px-6 max-w-7xl">
