@@ -52,7 +52,7 @@ router.post("/enquiry", async (req, res): Promise<void> => {
 
   await transporter.sendMail({
     from: `"Epic Travel Website" <${gmailUser}>`,
-    to: "epictravelagentplc@gmail.com",
+    to: "epictravelagentplc@gmail.com, info@epictagent.com",
     replyTo: email,
     subject: `New Enquiry: ${service} — ${name}`,
     html,
