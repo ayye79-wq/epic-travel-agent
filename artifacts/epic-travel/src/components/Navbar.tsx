@@ -35,7 +35,7 @@ export function Navbar() {
       }`}
     >
       <div className="container mx-auto px-6 max-w-7xl flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-3 z-50 relative">
+        <Link href="/" onClick={() => { setMobileMenuOpen(false); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="flex items-center gap-3 z-50 relative">
           <div className="h-16 w-16 rounded-full overflow-hidden border-2 border-primary/20 bg-white shrink-0">
             <img src={logoUrl} alt="Epic Travel Agent PLC" className="h-full w-full object-cover" />
           </div>
