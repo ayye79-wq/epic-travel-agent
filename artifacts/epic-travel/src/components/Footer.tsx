@@ -131,16 +131,45 @@ export function Footer() {
 
         <div className="border-t border-primary-foreground/10 pt-8 pb-4 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-primary-foreground/60">
           <p>&copy; {new Date().getFullYear()} Epic Travel Agent PLC. All rights reserved.</p>
-          <div className="flex items-center gap-5">
-            <a href="https://www.instagram.com/epictravelagentplc/" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors" aria-label="Instagram">
-              <Instagram size={18} />
+          <div className="flex items-center gap-3">
+            {/* Instagram */}
+            <a href="https://www.instagram.com/epictravelagentplc/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+              className="hover:scale-110 transition-transform duration-200"
+              style={{ display: "inline-flex" }}>
+              <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+                <defs>
+                  <radialGradient id="ig-grad" cx="30%" cy="107%" r="120%">
+                    <stop offset="0%" stopColor="#fdf497"/>
+                    <stop offset="10%" stopColor="#fdf497"/>
+                    <stop offset="50%" stopColor="#fd5949"/>
+                    <stop offset="68%" stopColor="#d6249f"/>
+                    <stop offset="100%" stopColor="#285AEB"/>
+                  </radialGradient>
+                </defs>
+                <rect width="36" height="36" rx="8" fill="url(#ig-grad)"/>
+                <rect x="10" y="10" width="16" height="16" rx="4.5" fill="none" stroke="white" strokeWidth="1.8"/>
+                <circle cx="18" cy="18" r="4.2" fill="none" stroke="white" strokeWidth="1.8"/>
+                <circle cx="23.2" cy="12.8" r="1.1" fill="white"/>
+              </svg>
             </a>
-            <a href="https://www.facebook.com/profile.php?id=61572163387466" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors" aria-label="Facebook">
-              <Facebook size={18} />
+            {/* Facebook */}
+            <a href="https://www.facebook.com/profile.php?id=61572163387466" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+              className="hover:scale-110 transition-transform duration-200"
+              style={{ display: "inline-flex" }}>
+              <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+                <rect width="36" height="36" rx="8" fill="#1877F2"/>
+                <path d="M20.5 18.5h-2V27h-3.5v-8.5H13V15h2v-2c0-2.8 1.4-4 4-4 .8 0 1.7.1 2.5.2V12h-1.5c-1.1 0-1.5.5-1.5 1.5V15h3l-.5 3.5z" fill="white"/>
+              </svg>
             </a>
-            <a href="https://www.tiktok.com/@epic.travel.agent" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors" aria-label="TikTok">
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/>
+            {/* TikTok */}
+            <a href="https://www.tiktok.com/@epic.travel.agent" target="_blank" rel="noopener noreferrer" aria-label="TikTok"
+              className="hover:scale-110 transition-transform duration-200"
+              style={{ display: "inline-flex" }}>
+              <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+                <rect width="36" height="36" rx="8" fill="#010101"/>
+                <path d="M22.5 9.5a4.2 4.2 0 0 0 3.5 3.5v2.8a6.9 6.9 0 0 1-3.5-1v5.2a5.3 5.3 0 1 1-5.3-5.3c.2 0 .5 0 .7.1v2.8a2.5 2.5 0 1 0 1.8 2.4V9.5h2.8z" fill="white"/>
+                <path d="M24.8 11.2a4.2 4.2 0 0 0 1.2 1.8v-1.8h-1.2z" fill="#69C9D0"/>
+                <path d="M22.5 9.5h-2.8v11.5a2.5 2.5 0 0 1-2.5 2.5 2.5 2.5 0 0 1-2.5-2.5 2.5 2.5 0 0 1 2.5-2.5V16a5.3 5.3 0 0 0-5.3 5.3 5.3 5.3 0 0 0 5.3 5.3 5.3 5.3 0 0 0 5.3-5.3V15c.9.6 2.1 1 3.5 1v-2.8a4.2 4.2 0 0 1-3.5-3.7z" fill="#EE1D52"/>
               </svg>
             </a>
           </div>
